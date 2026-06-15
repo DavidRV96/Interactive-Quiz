@@ -49,4 +49,18 @@ This project shows how JavaScript can dynamically update content on the page wit
 ---
 
 ## Prerequisites
-Before running this project, make sure you have
+Before running this project, make sure you have:
+- A web browser such as **Google Chrome**, **Microsoft Edge**, or **Firefox**
+- A code editor such as **Visual Studio Code** (recommended)
+- Basic understanding of:
+  - HTML
+  - CSS
+  - JavaScript
+  - DOM manipulation
+
+---
+
+## Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/DavidRV96/Interactive-Quiz.git
